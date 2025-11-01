@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    background-color: #1B244A;
+    
+}
+
+h1{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 60px;
+    margin-top: 0;
+}
+
+.main-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.teams{
+    height: 80vh;
+    width: 35vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.score{
+    border-radius: 10px;
+    background-color: black;
+    color: red;
+    height: 30vh;
+    width: 19vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 100px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    width: 19vw;
+    justify-content: space-between;
+}
+
+button {
+    background-color: transparent;
+    color: #9AABD8;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 30px;
+    border: 2px solid #9AABD8;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: #bbbcc0;
+    color: #8795bd;
+    border: 2px solid #8795bd;
+    cursor: pointer;
+}
+
+.btn {
+    padding: 20px 20px;
+}
+
+.new-game-btn-container {
+    text-align: center;
+}
+
+.new-game-btn {
+    padding: 15px 30px;
+}
